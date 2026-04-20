@@ -1,0 +1,197 @@
+/* d:/Personal projects/NotesApp/frontend/src/styles/Dashboard.css */
+
+.dashboard-layout {
+    display: flex;
+    height: 100vh;
+    background-color: #0F0F1A;
+    /* Deeper, richer dark blue-black */
+    color: #E2E8F0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* SIDEBAR */
+.notes-sidebar {
+    width: 260px;
+    background-color: #161625;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    padding: 32px 20px;
+}
+
+.sidebar-brand {
+    font-size: 22px;
+    font-weight: 800;
+    color: #4F46E5;
+    margin-bottom: 48px;
+    letter-spacing: -1px;
+}
+
+.menu-item {
+    background: transparent;
+    border: none;
+    color: #94A3B8;
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.menu-item:hover,
+.menu-item.active {
+    background: rgba(79, 70, 229, 0.1);
+    color: #6366F1;
+}
+
+/* MAIN CONTENT */
+.dashboard-main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.notes-section {
+    padding: 48px;
+    max-width: 1400px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.add-note-btn {
+    background: linear-gradient(135deg, #4F46E5, #7C3AED);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.4);
+}
+
+/* CARDS RE-DESIGN */
+.note-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 24px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.note-card:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(79, 70, 229, 0.3);
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* EMPTY STATE */
+.empty-state {
+    text-align: center;
+    margin-top: 100px;
+    color: #64748B;
+}
+
+.empty-icon {
+    font-size: 64px;
+    margin-bottom: 24px;
+    opacity: 0.3;
+}
+
+/* d:/Personal projects/NotesApp/frontend/src/styles/Dashboard.css */
+
+/* 1. Make sure the section has enough room */
+.notes-section {
+    padding: 40px;
+    width: 100%;
+}
+
+/* 2. FORCE the grid to behave */
+.notes-grid {
+    display: grid;
+    /* This creates as many cards as fit in a row, with a minimum width of 320px */
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 32px;
+    margin-top: 20px;
+}
+
+/* 3. Give the card some "Breathing Room" */
+.note-card {
+    background: #1E1E2F;
+    /* Slightly lighter than the background for depth */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 28px;
+    min-height: 200px;
+    /* Forces it to have some height even if content is short */
+    display: flex;
+    flex-direction: column;
+}
+
+.note-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.note-content {
+    font-size: 15px;
+    color: #94A3B8;
+    line-height: 1.6;
+    flex-grow: 1;
+    /* Pushes the footer to the bottom */
+}
+
+.note-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 16px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    /* Removed the border */
+    color: #ef4444;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.update-btn {
+    background: transparent;
+    border: none;
+    color: #6366F1;
+    /* Pro Indigo */
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.update-btn:hover {
+    background: rgba(99, 102, 241, 0.15);
+    /* Indigo highlight */
+}

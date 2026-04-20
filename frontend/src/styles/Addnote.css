@@ -1,0 +1,88 @@
+/* d:/Personal projects/NotesApp/frontend/src/styles/Addnote.css */
+
+.add-note-container {
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.writing-area {
+    width: 100%;
+    max-width: 800px;
+    /* Limits width for better reading experience */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* THE TITLE - Bold and Large */
+.title-input {
+    background: transparent;
+    border: none;
+    font-size: 42px;
+    font-weight: 800;
+    color: #E2E8F0;
+    outline: none;
+}
+
+.title-input::placeholder {
+    color: rgba(255, 255, 255, 0.1);
+}
+
+/* THE CONTENT - Clean and Spaced */
+.content-input {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #94A3B8;
+    min-height: 400px;
+    outline: none;
+    resize: none;
+    margin-top: 20px;
+}
+
+.content-input::placeholder {
+    color: rgba(255, 255, 255, 0.05);
+}
+
+/* THE ACTIONS */
+.writing-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 30px;
+}
+
+.cancel-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #64748B;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.cancel-btn:hover {
+    background: rgba(239, 68, 68, 0.1);
+    color: #EF4444;
+}
+
+.save-note-btn {
+    background: linear-gradient(135deg, #4F46E5, #7C3AED);
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.3);
+}
+
+.save-note-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.5);
+}
